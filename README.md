@@ -2,7 +2,7 @@
 
 # 9term
 
-9term is an SSH and SFTP app for macOS, Windows, Linux and Android. It is free, and you don't need an account.
+9term is an SSH and SFTP app for macOS, Windows, Linux and Android, and it is coming soon to iPhone and iPad. It is free, and you don't need an account.
 
 **[Download](https://github.com/9term/9term/releases/latest)** · [Try it in your browser](https://9term.com/try) · [9term.com](https://9term.com)
 
@@ -31,6 +31,7 @@ Take the file for your system from the [latest release](https://github.com/9term
 | Ubuntu 22.04 or later, 64-bit | `.deb` |
 | Other Linux, 64-bit | `.AppImage` |
 | Android, arm64 | `.apk` |
+| iPhone and iPad | Coming soon |
 
 The macOS and Windows apps are not signed yet, so your system may stop them the first time. On macOS, open System Settings > Privacy & Security and choose **Open Anyway**. On Windows, choose **More info**, then **Run anyway**.
 
