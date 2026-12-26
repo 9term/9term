@@ -33,7 +33,29 @@ Take the file for your system from the [latest release](https://github.com/9term
 | Android, arm64 | `.apk` |
 | iPhone and iPad | Coming soon |
 
-The macOS and Windows apps are not signed yet, so your system may stop them the first time. On macOS, open System Settings > Privacy & Security and choose **Open Anyway**. On Windows, choose **More info**, then **Run anyway**.
+The macOS and Windows apps are not signed yet, so your system may stop them the first time. On macOS, follow the steps below. On Windows, choose **More info**, then **Run anyway**.
+
+### First launch on macOS
+
+macOS stops 9term the first time and says:
+
+> Apple could not verify "9term" is free of malware that may harm your Mac or compromise your privacy.
+
+**Why it says that.** macOS shows this for any downloaded app that Apple hasn't scanned. We don't sign 9term with an Apple developer certificate or send it to Apple for that scan yet. The message doesn't mean that malware was found.
+
+**How to open it**
+
+1. Drag 9term to Applications and open it. When the message appears, choose **Done**.
+2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
+3. Next to the line about 9term, choose **Open Anyway**, then confirm. Your Mac may ask for your password.
+
+The button goes away about an hour after you try to open the app. If it's gone, open 9term again. After you install a new version, macOS may ask once more. Apple describes the same steps in [Open a Mac app from an unknown developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac).
+
+**Check that the file is ours.** Run this command, and compare the result with the SHA-256 next to the `.dmg` file in the [release](https://github.com/9term/9term/releases/latest):
+
+```bash
+shasum -a 256 ~/Downloads/9term_*.dmg
+```
 
 ## Bring your hosts
 
